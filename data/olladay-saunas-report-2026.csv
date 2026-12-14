@@ -1,0 +1,127 @@
+country,county_or_region,saunas,saunas_with_published_price,median_starting_price,currency,saunas_per_100k_people,figures_as_of
+Ireland,All,221,136,15.00,EUR,4.3,2026-12-02
+Ireland,Dublin,35,23,15.95,EUR,2.4,2026-12-02
+Ireland,Cork,31,23,20.00,EUR,5.3,2026-12-02
+Ireland,Galway,16,6,15.00,EUR,5.8,2026-12-02
+Ireland,Kerry,15,12,15.00,EUR,9.6,2026-12-02
+Ireland,Wicklow,14,9,15.00,EUR,9.0,2026-12-02
+Ireland,Donegal,11,8,20.00,EUR,6.6,2026-12-02
+Ireland,Mayo,9,4,,EUR,6.5,2026-12-02
+Ireland,Kildare,8,6,15.00,EUR,3.2,2026-12-02
+Ireland,Waterford,8,3,,EUR,6.3,2026-12-02
+Ireland,Sligo,7,2,,EUR,10.0,2026-12-02
+Ireland,Wexford,7,2,,EUR,4.3,2026-12-02
+Ireland,Cavan,6,4,,EUR,7.3,2026-12-02
+Ireland,Louth,6,4,,EUR,4.3,2026-12-02
+Ireland,Westmeath,6,4,,EUR,6.2,2026-12-02
+Ireland,Clare,5,2,,EUR,3.9,2026-12-02
+Ireland,Kilkenny,5,3,,EUR,4.8,2026-12-02
+Ireland,Meath,5,5,14.50,EUR,2.3,2026-12-02
+Ireland,Roscommon,4,2,,EUR,5.7,2026-12-02
+Ireland,Tipperary,4,2,,EUR,2.4,2026-12-02
+Ireland,Carlow,3,2,,EUR,4.8,2026-12-02
+Ireland,Laois,3,2,,EUR,3.3,2026-12-02
+Ireland,Leitrim,3,2,,EUR,8.5,2026-12-02
+Ireland,Limerick,3,2,,EUR,1.4,2026-12-02
+Ireland,Monaghan,3,2,,EUR,4.6,2026-12-02
+Ireland,Longford,2,1,,EUR,4.3,2026-12-02
+Ireland,Offaly,2,1,,EUR,2.4,2026-12-02
+UK,All,810,375,15.00,GBP,,2026-12-02
+UK,Greater London,58,27,19.00,GBP,,2026-12-02
+UK,East Sussex,49,21,16.00,GBP,,2026-12-02
+UK,Cornwall,41,19,14.00,GBP,,2026-12-02
+UK,Devon,35,14,14.50,GBP,,2026-12-02
+UK,North Yorkshire,30,8,15.00,GBP,,2026-12-02
+UK,Dorset,26,10,15.00,GBP,,2026-12-02
+UK,Norfolk,26,13,15.00,GBP,,2026-12-02
+UK,Highland,25,9,17.00,GBP,,2026-12-02
+UK,Somerset,24,15,15.00,GBP,,2026-12-02
+UK,Hampshire,21,9,15.00,GBP,,2026-12-02
+UK,Kent,18,6,21.00,GBP,,2026-12-02
+UK,Argyll and Bute,16,7,17.00,GBP,,2026-12-02
+UK,Gloucestershire,15,9,15.00,GBP,,2026-12-02
+UK,Bristol,13,9,12.00,GBP,,2026-12-02
+UK,Cumbria,13,5,18.00,GBP,,2026-12-02
+UK,Oxfordshire,13,11,18.00,GBP,,2026-12-02
+UK,Perth and Kinross,13,7,16.00,GBP,,2026-12-02
+UK,Gwynedd,12,9,17.00,GBP,,2026-12-02
+UK,Surrey,12,7,15.00,GBP,,2026-12-02
+UK,Essex,11,5,15.00,GBP,,2026-12-02
+UK,Greater Manchester,11,4,,GBP,,2026-12-02
+UK,Aberdeenshire,10,3,,GBP,,2026-12-02
+UK,Fife,10,10,16.00,GBP,,2026-12-02
+UK,Wiltshire,10,4,,GBP,,2026-12-02
+UK,Dumfries and Galloway,9,0,,GBP,,2026-12-02
+UK,West Sussex,9,5,10.00,GBP,,2026-12-02
+UK,West Yorkshire,9,2,,GBP,,2026-12-02
+UK,Down,8,5,16.00,GBP,,2026-12-02
+UK,Hertfordshire,8,3,,GBP,,2026-12-02
+UK,Antrim,7,4,,GBP,,2026-12-02
+UK,Buckinghamshire,7,3,,GBP,,2026-12-02
+UK,Cambridgeshire,7,3,,GBP,,2026-12-02
+UK,Derbyshire,7,3,,GBP,,2026-12-02
+UK,Lancashire,7,4,,GBP,,2026-12-02
+UK,Londonderry,7,4,,GBP,,2026-12-02
+UK,Merseyside,7,3,,GBP,,2026-12-02
+UK,Pembrokeshire,7,5,15.00,GBP,,2026-12-02
+UK,Stirling,7,4,,GBP,,2026-12-02
+UK,Cardiff,6,4,,GBP,,2026-12-02
+UK,City of Edinburgh,6,1,,GBP,,2026-12-02
+UK,Glasgow,6,1,,GBP,,2026-12-02
+UK,Suffolk,6,3,,GBP,,2026-12-02
+UK,Swansea,6,4,,GBP,,2026-12-02
+UK,Tyne and Wear,6,2,,GBP,,2026-12-02
+UK,Worcestershire,6,2,,GBP,,2026-12-02
+UK,Berkshire,5,2,,GBP,,2026-12-02
+UK,Ceredigion,5,1,,GBP,,2026-12-02
+UK,Cheshire,5,2,,GBP,,2026-12-02
+UK,Denbighshire,5,2,,GBP,,2026-12-02
+UK,East Lothian,5,3,,GBP,,2026-12-02
+UK,Lincolnshire,5,2,,GBP,,2026-12-02
+UK,Moray,5,4,,GBP,,2026-12-02
+UK,Northamptonshire,5,2,,GBP,,2026-12-02
+UK,Northumberland,5,2,,GBP,,2026-12-02
+UK,Scottish Borders,5,1,,GBP,,2026-12-02
+UK,South Yorkshire,5,2,,GBP,,2026-12-02
+UK,Anglesey,4,3,,GBP,,2026-12-02
+UK,Carmarthenshire,4,2,,GBP,,2026-12-02
+UK,Leicestershire,4,2,,GBP,,2026-12-02
+UK,South Ayrshire,4,2,,GBP,,2026-12-02
+UK,West Midlands,4,2,,GBP,,2026-12-02
+UK,Aberdeen,3,3,,GBP,,2026-12-02
+UK,Angus,3,2,,GBP,,2026-12-02
+UK,Bridgend,3,2,,GBP,,2026-12-02
+UK,Conwy,3,1,,GBP,,2026-12-02
+UK,Herefordshire,3,1,,GBP,,2026-12-02
+UK,Isle of Wight,3,1,,GBP,,2026-12-02
+UK,Na h-Eileanan Siar,3,2,,GBP,,2026-12-02
+UK,Neath Port Talbot,3,2,,GBP,,2026-12-02
+UK,North Ayrshire,3,0,,GBP,,2026-12-02
+UK,Nottinghamshire,3,1,,GBP,,2026-12-02
+UK,Powys,3,1,,GBP,,2026-12-02
+UK,Shetland,3,2,,GBP,,2026-12-02
+UK,South Lanarkshire,3,1,,GBP,,2026-12-02
+UK,Staffordshire,3,2,,GBP,,2026-12-02
+UK,Warwickshire,3,1,,GBP,,2026-12-02
+UK,Armagh,2,1,,GBP,,2026-12-02
+UK,Caerphilly,2,2,,GBP,,2026-12-02
+UK,County Durham,2,1,,GBP,,2026-12-02
+UK,Isles of Scilly,2,0,,GBP,,2026-12-02
+UK,Orkney,2,2,,GBP,,2026-12-02
+UK,Renfrewshire,2,0,,GBP,,2026-12-02
+UK,Tyrone,2,1,,GBP,,2026-12-02
+UK,Vale of Glamorgan,2,2,,GBP,,2026-12-02
+UK,Clackmannanshire,1,0,,GBP,,2026-12-02
+UK,Dundee,1,1,,GBP,,2026-12-02
+UK,Fermanagh,1,1,,GBP,,2026-12-02
+UK,Flintshire,1,0,,GBP,,2026-12-02
+UK,Inverclyde,1,0,,GBP,,2026-12-02
+UK,Merthyr Tydfil,1,0,,GBP,,2026-12-02
+UK,Midlothian,1,1,,GBP,,2026-12-02
+UK,Monmouthshire,1,0,,GBP,,2026-12-02
+UK,Newport,1,0,,GBP,,2026-12-02
+UK,North Lanarkshire,1,0,,GBP,,2026-12-02
+UK,Rutland,1,0,,GBP,,2026-12-02
+UK,Shropshire,1,0,,GBP,,2026-12-02
+UK,Torfaen,1,1,,GBP,,2026-12-02
+UK,West Dunbartonshire,1,0,,GBP,,2026-12-02
